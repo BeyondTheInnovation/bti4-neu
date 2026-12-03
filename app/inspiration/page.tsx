@@ -211,7 +211,7 @@ export const metadata: Metadata = {
     title: "Inspiration · neu",
     description,
     url: "/inspiration",
-    images: "/opengraph-image",
+    images: "/opengraph-image.png",
   },
 }
 

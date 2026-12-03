@@ -71,7 +71,7 @@ export async function generateMetadata(props: {
   if (!page) notFound()
 
   const isHome = page.slugs.length === 0
-  const image = isHome ? "/opengraph-image" : ogImageOf(page.slugs)
+  const image = isHome ? "/opengraph-image.png" : ogImageOf(page.slugs)
   const title = isHome ? HOME_TITLE : `${page.data.title} · neu`
 
   return {
