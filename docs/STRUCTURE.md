@@ -24,7 +24,7 @@ app/
   inspiration/page.tsx   reference sites the shadow grammar came from
   api/search/            fumadocs search route
   not-found.tsx          the one 404 page, prerendered
-  opengraph-image.tsx, robots.ts, sitemap.ts
+  opengraph-image.png (committed, replace the file to change it), robots.ts, sitemap.ts
   globals.css            Tailwind entry, shadcn tokens, neu-theme.css, and the
                          fd-* palette tinted from --neu-surface
 components/

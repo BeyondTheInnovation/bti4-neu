@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "Playground · neu",
     description,
     url: "/playground",
-    images: "/opengraph-image",
+    images: "/opengraph-image.png",
   },
 }
 
