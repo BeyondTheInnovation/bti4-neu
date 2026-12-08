@@ -4,6 +4,7 @@ The site is a static Next.js export served by a Cloudflare Worker, `bti4-neu`, c
 
 - **Target**: Cloudflare Workers static assets, custom domain `neu.beyondtheinnovation.com`. Ids live on the BTI OS record for BTI4.
 - **Watched ref**: Workers Builds builds `main` for production.
+- **Branches**: `development` is the default branch and where work integrates; it deploys nothing. `main` is production and moves only with a release: a pull request from `development` into `main`, then a fast-forward of `main` to the release head once its checks pass. CI runs on pull requests into `main` only.
 - **Build**: `bun install --frozen-lockfile && bun run build`. `output: "export"` in `next.config.ts` writes the site to `out/`, including `public/_headers`. Search is a static index at `/api/search` that the dialog downloads and queries in the browser.
 - **Deploy**: Workers Builds runs `bunx wrangler deploy` after the build on `main`.
 - **Health**: `GET /healthz` returns 200 with `ok` and `Cache-Control: no-store`; the BTI OS deploy monitor probes it. `/r/registry.json` returns the registry as `application/json`.

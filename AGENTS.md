@@ -41,7 +41,7 @@ A neumorphic component library distributed as a shadcn registry, with a document
 
 ## Deployment
 
-`main` is the default branch and deploys the static export (`output: "export"`) to a Cloudflare Worker through Workers Builds. `DEPLOYMENT.md` has the build, URL and health rules; ids and domains live on the BTI OS record.
+`development` is the default branch and deploys nothing; `main` moves only with a release and deploys the static export (`output: "export"`) to a Cloudflare Worker through Workers Builds. `DEPLOYMENT.md` has the build, URL and health rules; ids and domains live on the BTI OS record.
 
 - Every route must prerender: no request-time APIs, and a route handler needs `export const dynamic = "force-static"`.
 - Build the export on Linux. A Windows build misnames the router's prefetch files.
