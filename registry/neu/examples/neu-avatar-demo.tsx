@@ -13,8 +13,8 @@ export function NeuAvatarDemo() {
   return (
     <div className="neu-ground flex items-center gap-6 rounded-(--neu-radius) p-8">
       <Avatar>
-        <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
-        <AvatarFallback>CN</AvatarFallback>
+        <AvatarImage src="/bti-mark.svg" alt="BTI" />
+        <AvatarFallback>BTI</AvatarFallback>
       </Avatar>
       <Avatar>
         <AvatarFallback>NE</AvatarFallback>
@@ -22,8 +22,8 @@ export function NeuAvatarDemo() {
       </Avatar>
       <AvatarGroup>
         <Avatar>
-          <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
-          <AvatarFallback>CN</AvatarFallback>
+          <AvatarImage src="/bti-mark.svg" alt="BTI" />
+          <AvatarFallback>BTI</AvatarFallback>
         </Avatar>
         <Avatar>
           <AvatarFallback>NE</AvatarFallback>
