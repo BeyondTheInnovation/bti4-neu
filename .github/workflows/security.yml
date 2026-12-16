@@ -1,9 +1,8 @@
 name: Security
 
 on:
-  push:
-    branches: [main]
   pull_request:
+    branches: [main]
 
 permissions:
   contents: read
@@ -76,7 +75,7 @@ jobs:
             --arg finished "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
             --arg url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
             --argjson findings "$findings" \
-            '{tool:"ai.report_run",input:{runner:"gitleaks",externalId:$id,event:$event,repo:$repo,status:$status,startedAt:$started,finishedAt:$finished,summary:("Secret scan found \($findings) leak(s)"),findings:$findings,runUrl:$url}}' > payload.json
+            '{tool:"automations.report_run",input:{runner:"gitleaks",externalId:$id,event:$event,repo:$repo,status:$status,startedAt:$started,finishedAt:$finished,summary:("Secret scan found \($findings) leak(s)"),findings:$findings,runUrl:$url}}' > payload.json
           curl -sf -X POST "$BTI_OS_URL/api/rpc" \
             -H "Authorization: Bearer $BTI_OS_REPORT_TOKEN" \
             -H "Content-Type: application/json" \
