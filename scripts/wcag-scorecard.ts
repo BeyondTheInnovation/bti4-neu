@@ -1947,7 +1947,7 @@ async function axeSweep(browser: Browser, scheme: Scheme) {
             const where = await page.evaluate(
               (targets) =>
                 targets.map((t) => {
-                  let el: Element | null = null
+                  let el: Element | null
                   try {
                     el = document.querySelector(t)
                   } catch {
